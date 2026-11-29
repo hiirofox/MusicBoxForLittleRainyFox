@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "title": "滚动五线谱演示曲",
+  "score": "demo.musicxml",
+  "audio": "demo.wav",
+  "audio_duration": 43.5,
+  "anchors": [
+    {
+      "beat": 0,
+      "time": 0.35,
+      "note": ""
+    },
+    {
+      "beat": 8,
+      "time": 4.35,
+      "note": ""
+    },
+    {
+      "beat": 16,
+      "time": 8.35,
+      "note": ""
+    },
+    {
+      "beat": 24,
+      "time": 12.35,
+      "note": ""
+    },
+    {
+      "beat": 32,
+      "time": 16.35,
+      "note": ""
+    },
+    {
+      "beat": 40,
+      "time": 18.35,
+      "note": ""
+    },
+    {
+      "beat": 48,
+      "time": 20.35,
+      "note": ""
+    },
+    {
+      "beat": 56,
+      "time": 22.35,
+      "note": ""
+    },
+    {
+      "beat": 64,
+      "time": 24.35,
+      "note": ""
+    },
+    {
+      "beat": 72,
+      "time": 26.35,
+      "note": ""
+    },
+    {
+      "beat": 80,
+      "time": 28.35,
+      "note": ""
+    },
+    {
+      "beat": 88,
+      "time": 32.35,
+      "note": ""
+    },
+    {
+      "beat": 96,
+      "time": 36.35,
+      "note": ""
+    },
+    {
+      "beat": 104,
+      "time": 40.35,
+      "note": ""
+    },
+    {
+      "beat": 107,
+      "time": 41.85,
+      "note": ""
+    }
+  ],
+  "start_mode": "extrapolate",
+  "end_mode": "extrapolate",
+  "reference_part": 0,
+  "video": {
+    "width": 1440,
+    "height": 1080,
+    "fps": 30,
+    "staff_portion": 0.5,
+    "staff_space_px": null,
+    "fade_px": 3.0,
+    "crf": 18,
+    "preset": "medium"
+  }
+}
